@@ -1,0 +1,3881 @@
+[
+ {
+  "id": 1,
+  "name": "Barbell Bench Press",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 12,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 71,
+  "rating": 4.6,
+  "description": "Barbell Bench Press is an intermediate gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 12 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Incline Dumbbell Press",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Dumbbell",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 62,
+  "rating": 3.7,
+  "description": "Incline Dumbbell Press is an intermediate gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Decline Bench Press",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 70,
+  "rating": 4.2,
+  "description": "Decline Bench Press is an intermediate gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Dumbbell Fly",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 46,
+  "rating": 4.7,
+  "description": "Dumbbell Fly is a beginner gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Cable Crossover",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Cable",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 21,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 67,
+  "rating": 3.8,
+  "description": "Cable Crossover is an intermediate gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 21 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Push-Up",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Bodyweight",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 10,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 51,
+  "rating": 3.9,
+  "description": "Push-Up is a beginner gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 10 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Chest Dip",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Bodyweight",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 9,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 88,
+  "rating": 4.3,
+  "description": "Chest Dip is an intermediate gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 9 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Machine Chest Press",
+  "sport": "Gym",
+  "skill": "Chest",
+  "equipment": "Machine",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 20,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 83,
+  "rating": 3.5,
+  "description": "Machine Chest Press is a beginner gym drill that builds pushing strength in the chest, front shoulders and triceps. It works best on your own and takes about 20 minutes.",
+  "instructions": [
+   "Set your shoulder blades back and down.",
+   "Lower under control until you feel a stretch across the chest.",
+   "Press back up while keeping your wrists stacked over your elbows.",
+   "Breathe out on the way up and reset before the next rep."
+  ],
+  "tips": [
+   "Keep a slight arch and your feet planted.",
+   "Stop each set one or two reps before failure."
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Conventional Deadlift",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Barbell",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 48,
+  "rating": 4.8,
+  "description": "Conventional Deadlift is an advanced gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Pull-Up",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Bodyweight",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 68,
+  "rating": 4.1,
+  "description": "Pull-Up is an intermediate gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Lat Pulldown",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Cable",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 14,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 41,
+  "rating": 3.4,
+  "description": "Lat Pulldown is a beginner gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 14 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Barbell Row",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 94,
+  "rating": 4.7,
+  "description": "Barbell Row is an intermediate gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Seated Cable Row",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Cable",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 85,
+  "rating": 4.4,
+  "description": "Seated Cable Row is a beginner gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Single-Arm Dumbbell Row",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 62,
+  "rating": 3.8,
+  "description": "Single-Arm Dumbbell Row is a beginner gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 15,
+  "name": "T-Bar Row",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 78,
+  "rating": 4,
+  "description": "T-Bar Row is an intermediate gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Face Pull",
+  "sport": "Gym",
+  "skill": "Back",
+  "equipment": "Cable",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 71,
+  "rating": 3.7,
+  "description": "Face Pull is a beginner gym drill that builds pulling strength in the lats, upper back and grip. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Brace your core and keep a neutral spine.",
+   "Start the pull by moving the shoulder blades.",
+   "Drive the elbows toward the hips.",
+   "Lower slowly until the arms are long again."
+  ],
+  "tips": [
+   "Avoid swinging the torso to move the weight.",
+   "Squeeze for a moment at the top of each rep."
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Back Squat",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 59,
+  "rating": 3.7,
+  "description": "Back Squat is an intermediate gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Front Squat",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Barbell",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 98,
+  "rating": 4.3,
+  "description": "Front Squat is an advanced gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Romanian Deadlift",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 99,
+  "rating": 4.1,
+  "description": "Romanian Deadlift is an intermediate gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Leg Press",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Machine",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 19,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 51,
+  "rating": 4.3,
+  "description": "Leg Press is a beginner gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 19 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Walking Lunge",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 51,
+  "rating": 4.5,
+  "description": "Walking Lunge is a beginner gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Bulgarian Split Squat",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Dumbbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 66,
+  "rating": 4.6,
+  "description": "Bulgarian Split Squat is an intermediate gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Lying Leg Curl",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Machine",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 14,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 88,
+  "rating": 4.7,
+  "description": "Lying Leg Curl is a beginner gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 14 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Leg Extension",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Machine",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 42,
+  "rating": 3.6,
+  "description": "Leg Extension is a beginner gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Standing Calf Raise",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Machine",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 62,
+  "rating": 3.8,
+  "description": "Standing Calf Raise is a beginner gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Barbell Hip Thrust",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 71,
+  "rating": 3.6,
+  "description": "Barbell Hip Thrust is an intermediate gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Goblet Squat",
+  "sport": "Gym",
+  "skill": "Legs",
+  "equipment": "Kettlebell",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 61,
+  "rating": 4.6,
+  "description": "Goblet Squat is a beginner gym drill that builds lower-body strength in the quads, hamstrings and glutes. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Set your stance and brace before you move.",
+   "Sit or hinge back while the knees track over the toes.",
+   "Reach full depth with a neutral back.",
+   "Drive through the whole foot to stand up."
+  ],
+  "tips": [
+   "Film one set from the side to check depth.",
+   "Add weight only when every rep looks the same."
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Overhead Press",
+  "sport": "Gym",
+  "skill": "Shoulders",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 79,
+  "rating": 4.9,
+  "description": "Overhead Press is an intermediate gym drill that builds shoulder strength and stability. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Brace the core and squeeze the glutes.",
+   "Move the weight in a smooth path without shrugging.",
+   "Pause briefly at the end range.",
+   "Lower under control."
+  ],
+  "tips": [
+   "Use lighter weights for raises than you expect.",
+   "Keep the ribs down to protect the lower back."
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Seated Dumbbell Press",
+  "sport": "Gym",
+  "skill": "Shoulders",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 66,
+  "rating": 4.9,
+  "description": "Seated Dumbbell Press is a beginner gym drill that builds shoulder strength and stability. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Brace the core and squeeze the glutes.",
+   "Move the weight in a smooth path without shrugging.",
+   "Pause briefly at the end range.",
+   "Lower under control."
+  ],
+  "tips": [
+   "Use lighter weights for raises than you expect.",
+   "Keep the ribs down to protect the lower back."
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Lateral Raise",
+  "sport": "Gym",
+  "skill": "Shoulders",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 98,
+  "rating": 3.9,
+  "description": "Lateral Raise is a beginner gym drill that builds shoulder strength and stability. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Brace the core and squeeze the glutes.",
+   "Move the weight in a smooth path without shrugging.",
+   "Pause briefly at the end range.",
+   "Lower under control."
+  ],
+  "tips": [
+   "Use lighter weights for raises than you expect.",
+   "Keep the ribs down to protect the lower back."
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Rear Delt Fly",
+  "sport": "Gym",
+  "skill": "Shoulders",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 20,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 91,
+  "rating": 4.6,
+  "description": "Rear Delt Fly is a beginner gym drill that builds shoulder strength and stability. It works best on your own and takes about 20 minutes.",
+  "instructions": [
+   "Brace the core and squeeze the glutes.",
+   "Move the weight in a smooth path without shrugging.",
+   "Pause briefly at the end range.",
+   "Lower under control."
+  ],
+  "tips": [
+   "Use lighter weights for raises than you expect.",
+   "Keep the ribs down to protect the lower back."
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Arnold Press",
+  "sport": "Gym",
+  "skill": "Shoulders",
+  "equipment": "Dumbbell",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 89,
+  "rating": 4.2,
+  "description": "Arnold Press is an intermediate gym drill that builds shoulder strength and stability. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Brace the core and squeeze the glutes.",
+   "Move the weight in a smooth path without shrugging.",
+   "Pause briefly at the end range.",
+   "Lower under control."
+  ],
+  "tips": [
+   "Use lighter weights for raises than you expect.",
+   "Keep the ribs down to protect the lower back."
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Barbell Curl",
+  "sport": "Gym",
+  "skill": "Arms",
+  "equipment": "Barbell",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 60,
+  "rating": 3.9,
+  "description": "Barbell Curl is a beginner gym drill that builds arm strength in the biceps and triceps. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Pin the elbows in one position.",
+   "Move only at the elbow joint.",
+   "Squeeze hard at full contraction.",
+   "Take two or three seconds to lower."
+  ],
+  "tips": [
+   "Leave the ego weight for compound lifts.",
+   "Full range of motion beats heavy partial reps."
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Hammer Curl",
+  "sport": "Gym",
+  "skill": "Arms",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 73,
+  "rating": 4.4,
+  "description": "Hammer Curl is a beginner gym drill that builds arm strength in the biceps and triceps. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Pin the elbows in one position.",
+   "Move only at the elbow joint.",
+   "Squeeze hard at full contraction.",
+   "Take two or three seconds to lower."
+  ],
+  "tips": [
+   "Leave the ego weight for compound lifts.",
+   "Full range of motion beats heavy partial reps."
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Triceps Pushdown",
+  "sport": "Gym",
+  "skill": "Arms",
+  "equipment": "Cable",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 3.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 69,
+  "rating": 4.1,
+  "description": "Triceps Pushdown is a beginner gym drill that builds arm strength in the biceps and triceps. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Pin the elbows in one position.",
+   "Move only at the elbow joint.",
+   "Squeeze hard at full contraction.",
+   "Take two or three seconds to lower."
+  ],
+  "tips": [
+   "Leave the ego weight for compound lifts.",
+   "Full range of motion beats heavy partial reps."
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Skull Crusher",
+  "sport": "Gym",
+  "skill": "Arms",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 12,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 81,
+  "rating": 4,
+  "description": "Skull Crusher is an intermediate gym drill that builds arm strength in the biceps and triceps. It works best on your own and takes about 12 minutes.",
+  "instructions": [
+   "Pin the elbows in one position.",
+   "Move only at the elbow joint.",
+   "Squeeze hard at full contraction.",
+   "Take two or three seconds to lower."
+  ],
+  "tips": [
+   "Leave the ego weight for compound lifts.",
+   "Full range of motion beats heavy partial reps."
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Close-Grip Bench Press",
+  "sport": "Gym",
+  "skill": "Arms",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 95,
+  "rating": 3.6,
+  "description": "Close-Grip Bench Press is an intermediate gym drill that builds arm strength in the biceps and triceps. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Pin the elbows in one position.",
+   "Move only at the elbow joint.",
+   "Squeeze hard at full contraction.",
+   "Take two or three seconds to lower."
+  ],
+  "tips": [
+   "Leave the ego weight for compound lifts.",
+   "Full range of motion beats heavy partial reps."
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Plank Hold",
+  "sport": "Gym",
+  "skill": "Core",
+  "equipment": "Bodyweight",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 14,
+  "met": 3.5,
+  "target": {
+   "minutes": 7
+  },
+  "popularity": 57,
+  "rating": 4.1,
+  "description": "Plank Hold is a beginner gym drill that builds trunk stability and anti-rotation strength. It works best on your own and takes about 14 minutes.",
+  "instructions": [
+   "Brace as if someone is about to poke your stomach.",
+   "Keep the pelvis tucked and the ribs down.",
+   "Move slowly and avoid using momentum.",
+   "Breathe steadily throughout the set."
+  ],
+  "tips": [
+   "Quality beats duration — stop when form breaks.",
+   "Train core at the end of the session."
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Hanging Leg Raise",
+  "sport": "Gym",
+  "skill": "Core",
+  "equipment": "Bodyweight",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 10,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 62,
+  "rating": 4.5,
+  "description": "Hanging Leg Raise is an intermediate gym drill that builds trunk stability and anti-rotation strength. It works best on your own and takes about 10 minutes.",
+  "instructions": [
+   "Brace as if someone is about to poke your stomach.",
+   "Keep the pelvis tucked and the ribs down.",
+   "Move slowly and avoid using momentum.",
+   "Breathe steadily throughout the set."
+  ],
+  "tips": [
+   "Quality beats duration — stop when form breaks.",
+   "Train core at the end of the session."
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Cable Woodchop",
+  "sport": "Gym",
+  "skill": "Core",
+  "equipment": "Cable",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 21,
+  "met": 6,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 41,
+  "rating": 4.2,
+  "description": "Cable Woodchop is a beginner gym drill that builds trunk stability and anti-rotation strength. It works best on your own and takes about 21 minutes.",
+  "instructions": [
+   "Brace as if someone is about to poke your stomach.",
+   "Keep the pelvis tucked and the ribs down.",
+   "Move slowly and avoid using momentum.",
+   "Breathe steadily throughout the set."
+  ],
+  "tips": [
+   "Quality beats duration — stop when form breaks.",
+   "Train core at the end of the session."
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Ab Wheel Rollout",
+  "sport": "Gym",
+  "skill": "Core",
+  "equipment": "Bodyweight",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 71,
+  "rating": 3.6,
+  "description": "Ab Wheel Rollout is an intermediate gym drill that builds trunk stability and anti-rotation strength. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Brace as if someone is about to poke your stomach.",
+   "Keep the pelvis tucked and the ribs down.",
+   "Move slowly and avoid using momentum.",
+   "Breathe steadily throughout the set."
+  ],
+  "tips": [
+   "Quality beats duration — stop when form breaks.",
+   "Train core at the end of the session."
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Russian Twist",
+  "sport": "Gym",
+  "skill": "Core",
+  "equipment": "Bodyweight",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 12,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 48,
+  "rating": 4.7,
+  "description": "Russian Twist is a beginner gym drill that builds trunk stability and anti-rotation strength. It works best on your own and takes about 12 minutes.",
+  "instructions": [
+   "Brace as if someone is about to poke your stomach.",
+   "Keep the pelvis tucked and the ribs down.",
+   "Move slowly and avoid using momentum.",
+   "Breathe steadily throughout the set."
+  ],
+  "tips": [
+   "Quality beats duration — stop when form breaks.",
+   "Train core at the end of the session."
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Kettlebell Swing",
+  "sport": "Gym",
+  "skill": "Full body",
+  "equipment": "Kettlebell",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 44,
+  "rating": 4.4,
+  "description": "Kettlebell Swing is an intermediate gym drill that builds total-body power and coordination. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Warm up the hips and shoulders first.",
+   "Load the hips, then move explosively.",
+   "Keep the bar or weight close to the body.",
+   "Reset fully between reps."
+  ],
+  "tips": [
+   "Power work goes first in a session, when you are fresh.",
+   "Stop the set as soon as speed drops."
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Power Clean",
+  "sport": "Gym",
+  "skill": "Full body",
+  "equipment": "Barbell",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "strength",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "sets": 4,
+   "reps": 8,
+   "weightKg": 20
+  },
+  "popularity": 55,
+  "rating": 4,
+  "description": "Power Clean is an advanced gym drill that builds total-body power and coordination. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Warm up the hips and shoulders first.",
+   "Load the hips, then move explosively.",
+   "Keep the bar or weight close to the body.",
+   "Reset fully between reps."
+  ],
+  "tips": [
+   "Power work goes first in a session, when you are fresh.",
+   "Stop the set as soon as speed drops."
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Burpees",
+  "sport": "Gym",
+  "skill": "Conditioning",
+  "equipment": "Bodyweight",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 11,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 76,
+  "rating": 3.7,
+  "description": "Burpees is an intermediate gym drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 11 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Rowing Machine Intervals",
+  "sport": "Gym",
+  "skill": "Conditioning",
+  "equipment": "Machine",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "minutes": 7
+  },
+  "popularity": 98,
+  "rating": 3.7,
+  "description": "Rowing Machine Intervals is an intermediate gym drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Assault Bike Sprints",
+  "sport": "Gym",
+  "skill": "Conditioning",
+  "equipment": "Machine",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "minutes": 9
+  },
+  "popularity": 70,
+  "rating": 4.7,
+  "description": "Assault Bike Sprints is an advanced gym drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Jump Rope",
+  "sport": "Gym",
+  "skill": "Conditioning",
+  "equipment": "Jump rope",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 11,
+  "met": 6,
+  "target": {
+   "minutes": 6
+  },
+  "popularity": 61,
+  "rating": 3.8,
+  "description": "Jump Rope is a beginner gym drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 11 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Box Jump",
+  "sport": "Gym",
+  "skill": "Full body",
+  "equipment": "Plyo box",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 11,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 50,
+  "rating": 4.9,
+  "description": "Box Jump is an intermediate gym drill that builds total-body power and coordination. It works best on your own and takes about 11 minutes.",
+  "instructions": [
+   "Warm up the hips and shoulders first.",
+   "Load the hips, then move explosively.",
+   "Keep the bar or weight close to the body.",
+   "Reset fully between reps."
+  ],
+  "tips": [
+   "Power work goes first in a session, when you are fresh.",
+   "Stop the set as soon as speed drops."
+  ]
+ },
+ {
+  "id": 50,
+  "name": "Farmer's Carry",
+  "sport": "Gym",
+  "skill": "Full body",
+  "equipment": "Dumbbell",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 6,
+  "target": {
+   "minutes": 9
+  },
+  "popularity": 75,
+  "rating": 4.2,
+  "description": "Farmer's Carry is a beginner gym drill that builds total-body power and coordination. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Warm up the hips and shoulders first.",
+   "Load the hips, then move explosively.",
+   "Keep the bar or weight close to the body.",
+   "Reset fully between reps."
+  ],
+  "tips": [
+   "Power work goes first in a session, when you are fresh.",
+   "Stop the set as soon as speed drops."
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Form Shooting",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 20,
+  "met": 3.5,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 62,
+  "rating": 3.9,
+  "description": "Form Shooting is a beginner basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 20 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Free Throw Routine",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 19,
+  "met": 3.5,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 64,
+  "rating": 4.1,
+  "description": "Free Throw Routine is a beginner basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 19 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Spot-Up Jumpers",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 61,
+  "rating": 3.6,
+  "description": "Spot-Up Jumpers is an intermediate basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 54,
+  "name": "Around the World",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 64,
+  "rating": 3.4,
+  "description": "Around the World is a beginner basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 55,
+  "name": "Catch-and-Shoot Threes",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 19,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 72,
+  "rating": 3.7,
+  "description": "Catch-and-Shoot Threes is an intermediate basketball drill that builds shooting technique and consistency under repetition. It works best with a partner and takes about 19 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 56,
+  "name": "Pull-Up Jumper off the Dribble",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 24,
+  "met": 8.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 94,
+  "rating": 4.9,
+  "description": "Pull-Up Jumper off the Dribble is an advanced basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 24 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 57,
+  "name": "Step-Back Three",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 23,
+  "met": 8.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 54,
+  "rating": 4.2,
+  "description": "Step-Back Three is an advanced basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 23 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 58,
+  "name": "Elbow Fadeaways",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Advanced",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 6,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 91,
+  "rating": 4.7,
+  "description": "Elbow Fadeaways is an advanced basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Corner Three Series",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 25,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 60,
+  "rating": 4.4,
+  "description": "Corner Three Series is an intermediate basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 25 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 60,
+  "name": "5-Spot Shooting Challenge",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 93,
+  "rating": 3.6,
+  "description": "5-Spot Shooting Challenge is an intermediate basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 61,
+  "name": "Beat the Pro",
+  "sport": "Basketball",
+  "skill": "Shooting",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 99,
+  "rating": 5,
+  "description": "Beat the Pro is an intermediate basketball drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 22 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 62,
+  "name": "Stationary Pound Dribble",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 11,
+  "met": 3.5,
+  "target": {
+   "minutes": 6
+  },
+  "popularity": 62,
+  "rating": 3.5,
+  "description": "Stationary Pound Dribble is a beginner basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 11 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 63,
+  "name": "Two-Ball Dribbling",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "minutes": 8
+  },
+  "popularity": 50,
+  "rating": 4.2,
+  "description": "Two-Ball Dribbling is an intermediate basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 64,
+  "name": "Crossover Series",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 10,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 87,
+  "rating": 3.8,
+  "description": "Crossover Series is a beginner basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 10 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 65,
+  "name": "Behind-the-Back Combo",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 10,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 60,
+  "rating": 4.6,
+  "description": "Behind-the-Back Combo is an intermediate basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 10 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 66,
+  "name": "Cone Weave Dribble",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 14,
+  "met": 8.5,
+  "target": {
+   "minutes": 7
+  },
+  "popularity": 96,
+  "rating": 4.3,
+  "description": "Cone Weave Dribble is an intermediate basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 14 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 67,
+  "name": "Tennis Ball Dribble",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Ball",
+  "difficulty": "Advanced",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "minutes": 8
+  },
+  "popularity": 78,
+  "rating": 4.9,
+  "description": "Tennis Ball Dribble is an advanced basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 68,
+  "name": "Full-Court Speed Dribble",
+  "sport": "Basketball",
+  "skill": "Ball handling",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 67,
+  "rating": 3.5,
+  "description": "Full-Court Speed Dribble is an intermediate basketball drill that builds ball control with both hands and eyes up. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Get low in an athletic stance.",
+   "Pound the ball hard below the waist.",
+   "Keep your eyes forward, not on the ball.",
+   "Switch hands and repeat every combination."
+  ],
+  "tips": [
+   "Weak hand gets double the reps.",
+   "Speed up only when the ball stays under control."
+  ]
+ },
+ {
+  "id": 69,
+  "name": "Wall Chest Passes",
+  "sport": "Basketball",
+  "skill": "Passing",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 49,
+  "rating": 4.3,
+  "description": "Wall Chest Passes is a beginner basketball drill that builds passing accuracy, timing and decision making. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 70,
+  "name": "Partner Bounce Passes",
+  "sport": "Basketball",
+  "skill": "Passing",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 14,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 60,
+  "rating": 4,
+  "description": "Partner Bounce Passes is a beginner basketball drill that builds passing accuracy, timing and decision making. It works best with a partner and takes about 14 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 71,
+  "name": "Outlet Pass Drill",
+  "sport": "Basketball",
+  "skill": "Passing",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 17,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 88,
+  "rating": 4.2,
+  "description": "Outlet Pass Drill is an intermediate basketball drill that builds passing accuracy, timing and decision making. It works best with a partner and takes about 17 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 72,
+  "name": "Three-Man Weave",
+  "sport": "Basketball",
+  "skill": "Passing",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Team",
+  "durationMin": 14,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 70,
+  "rating": 3.5,
+  "description": "Three-Man Weave is an intermediate basketball drill that builds passing accuracy, timing and decision making. It works best in a small group and takes about 14 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 73,
+  "name": "No-Look Pass Reads",
+  "sport": "Basketball",
+  "skill": "Passing",
+  "equipment": "Ball",
+  "difficulty": "Advanced",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 21,
+  "met": 6,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 80,
+  "rating": 3.6,
+  "description": "No-Look Pass Reads is an advanced basketball drill that builds passing accuracy, timing and decision making. It works best with a partner and takes about 21 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 74,
+  "name": "Mikan Drill",
+  "sport": "Basketball",
+  "skill": "Finishing",
+  "equipment": "Ball & hoop",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 23,
+  "met": 6,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 53,
+  "rating": 3.5,
+  "description": "Mikan Drill is a beginner basketball drill that builds finishing around the rim with both hands. It works best on your own and takes about 23 minutes.",
+  "instructions": [
+   "Approach with controlled steps.",
+   "Protect the ball with your body.",
+   "Use the backboard when the angle allows.",
+   "Land balanced and ready for a rebound."
+  ],
+  "tips": [
+   "Alternate hands every round.",
+   "Add a defender pad once you hit 80%."
+  ]
+ },
+ {
+  "id": 75,
+  "name": "Reverse Layups",
+  "sport": "Basketball",
+  "skill": "Finishing",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 20,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 84,
+  "rating": 4.9,
+  "description": "Reverse Layups is an intermediate basketball drill that builds finishing around the rim with both hands. It works best on your own and takes about 20 minutes.",
+  "instructions": [
+   "Approach with controlled steps.",
+   "Protect the ball with your body.",
+   "Use the backboard when the angle allows.",
+   "Land balanced and ready for a rebound."
+  ],
+  "tips": [
+   "Alternate hands every round.",
+   "Add a defender pad once you hit 80%."
+  ]
+ },
+ {
+  "id": 76,
+  "name": "Euro Step Finishes",
+  "sport": "Basketball",
+  "skill": "Finishing",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 20,
+  "met": 8.5,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 43,
+  "rating": 4.4,
+  "description": "Euro Step Finishes is an intermediate basketball drill that builds finishing around the rim with both hands. It works best on your own and takes about 20 minutes.",
+  "instructions": [
+   "Approach with controlled steps.",
+   "Protect the ball with your body.",
+   "Use the backboard when the angle allows.",
+   "Land balanced and ready for a rebound."
+  ],
+  "tips": [
+   "Alternate hands every round.",
+   "Add a defender pad once you hit 80%."
+  ]
+ },
+ {
+  "id": 77,
+  "name": "Floater Series",
+  "sport": "Basketball",
+  "skill": "Finishing",
+  "equipment": "Ball & hoop",
+  "difficulty": "Advanced",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 19,
+  "met": 6,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 69,
+  "rating": 4,
+  "description": "Floater Series is an advanced basketball drill that builds finishing around the rim with both hands. It works best on your own and takes about 19 minutes.",
+  "instructions": [
+   "Approach with controlled steps.",
+   "Protect the ball with your body.",
+   "Use the backboard when the angle allows.",
+   "Land balanced and ready for a rebound."
+  ],
+  "tips": [
+   "Alternate hands every round.",
+   "Add a defender pad once you hit 80%."
+  ]
+ },
+ {
+  "id": 78,
+  "name": "Contact Layups with Pad",
+  "sport": "Basketball",
+  "skill": "Finishing",
+  "equipment": "Ball & hoop",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 19,
+  "met": 8.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 90,
+  "rating": 4.8,
+  "description": "Contact Layups with Pad is an advanced basketball drill that builds finishing around the rim with both hands. It works best with a partner and takes about 19 minutes.",
+  "instructions": [
+   "Approach with controlled steps.",
+   "Protect the ball with your body.",
+   "Use the backboard when the angle allows.",
+   "Land balanced and ready for a rebound."
+  ],
+  "tips": [
+   "Alternate hands every round.",
+   "Add a defender pad once you hit 80%."
+  ]
+ },
+ {
+  "id": 79,
+  "name": "Defensive Slides",
+  "sport": "Basketball",
+  "skill": "Defense",
+  "equipment": "Cones",
+  "difficulty": "Beginner",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 19,
+  "met": 8.5,
+  "target": {
+   "minutes": 10
+  },
+  "popularity": 73,
+  "rating": 3.5,
+  "description": "Defensive Slides is a beginner basketball drill that builds defensive footwork, positioning and effort. It works best on your own and takes about 19 minutes.",
+  "instructions": [
+   "Stay low with a wide base.",
+   "Slide without crossing your feet.",
+   "Keep hands active and eyes on the hips.",
+   "Recover to the starting spot after each rep."
+  ],
+  "tips": [
+   "Talk constantly — defense is communication.",
+   "Short, intense rounds beat long tired ones."
+  ]
+ },
+ {
+  "id": 80,
+  "name": "Closeout Drill",
+  "sport": "Basketball",
+  "skill": "Defense",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 55,
+  "rating": 4.4,
+  "description": "Closeout Drill is an intermediate basketball drill that builds defensive footwork, positioning and effort. It works best with a partner and takes about 15 minutes.",
+  "instructions": [
+   "Stay low with a wide base.",
+   "Slide without crossing your feet.",
+   "Keep hands active and eyes on the hips.",
+   "Recover to the starting spot after each rep."
+  ],
+  "tips": [
+   "Talk constantly — defense is communication.",
+   "Short, intense rounds beat long tired ones."
+  ]
+ },
+ {
+  "id": 81,
+  "name": "Shell Drill",
+  "sport": "Basketball",
+  "skill": "Defense",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Team",
+  "durationMin": 10,
+  "met": 6,
+  "target": {
+   "minutes": 5
+  },
+  "popularity": 68,
+  "rating": 4.4,
+  "description": "Shell Drill is an intermediate basketball drill that builds defensive footwork, positioning and effort. It works best in a small group and takes about 10 minutes.",
+  "instructions": [
+   "Stay low with a wide base.",
+   "Slide without crossing your feet.",
+   "Keep hands active and eyes on the hips.",
+   "Recover to the starting spot after each rep."
+  ],
+  "tips": [
+   "Talk constantly — defense is communication.",
+   "Short, intense rounds beat long tired ones."
+  ]
+ },
+ {
+  "id": 82,
+  "name": "Zig-Zag Defense",
+  "sport": "Basketball",
+  "skill": "Defense",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 60,
+  "rating": 4.8,
+  "description": "Zig-Zag Defense is an intermediate basketball drill that builds defensive footwork, positioning and effort. It works best with a partner and takes about 17 minutes.",
+  "instructions": [
+   "Stay low with a wide base.",
+   "Slide without crossing your feet.",
+   "Keep hands active and eyes on the hips.",
+   "Recover to the starting spot after each rep."
+  ],
+  "tips": [
+   "Talk constantly — defense is communication.",
+   "Short, intense rounds beat long tired ones."
+  ]
+ },
+ {
+  "id": 83,
+  "name": "Box-Out Drill",
+  "sport": "Basketball",
+  "skill": "Rebounding",
+  "equipment": "Ball & hoop",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 67,
+  "rating": 4.2,
+  "description": "Box-Out Drill is a beginner basketball drill that builds rebounding timing, contact and second jumps. It works best with a partner and takes about 18 minutes.",
+  "instructions": [
+   "Find a body and make contact first.",
+   "Hold the box-out until the ball hits the rim.",
+   "Jump with two hands up.",
+   "Chin the ball when you land."
+  ],
+  "tips": [
+   "Assume every shot is a miss.",
+   "Explode off two feet whenever possible."
+  ]
+ },
+ {
+  "id": 84,
+  "name": "Tip Drill",
+  "sport": "Basketball",
+  "skill": "Rebounding",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 41,
+  "rating": 3.5,
+  "description": "Tip Drill is an intermediate basketball drill that builds rebounding timing, contact and second jumps. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Find a body and make contact first.",
+   "Hold the box-out until the ball hits the rim.",
+   "Jump with two hands up.",
+   "Chin the ball when you land."
+  ],
+  "tips": [
+   "Assume every shot is a miss.",
+   "Explode off two feet whenever possible."
+  ]
+ },
+ {
+  "id": 85,
+  "name": "Superman Rebounding",
+  "sport": "Basketball",
+  "skill": "Rebounding",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 72,
+  "rating": 4,
+  "description": "Superman Rebounding is an intermediate basketball drill that builds rebounding timing, contact and second jumps. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Find a body and make contact first.",
+   "Hold the box-out until the ball hits the rim.",
+   "Jump with two hands up.",
+   "Chin the ball when you land."
+  ],
+  "tips": [
+   "Assume every shot is a miss.",
+   "Explode off two feet whenever possible."
+  ]
+ },
+ {
+  "id": 86,
+  "name": "Suicide Sprints",
+  "sport": "Basketball",
+  "skill": "Conditioning",
+  "equipment": "Court",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "minutes": 8
+  },
+  "popularity": 79,
+  "rating": 4.3,
+  "description": "Suicide Sprints is an intermediate basketball drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 87,
+  "name": "17s Sprint Test",
+  "sport": "Basketball",
+  "skill": "Conditioning",
+  "equipment": "Court",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 14,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 48,
+  "rating": 4.6,
+  "description": "17s Sprint Test is an advanced basketball drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 14 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 88,
+  "name": "Defensive Stance Wall Sit",
+  "sport": "Basketball",
+  "skill": "Conditioning",
+  "equipment": "Bodyweight",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "minutes": 9
+  },
+  "popularity": 97,
+  "rating": 4.1,
+  "description": "Defensive Stance Wall Sit is a beginner basketball drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 89,
+  "name": "Vertical Jump Training",
+  "sport": "Basketball",
+  "skill": "Conditioning",
+  "equipment": "Plyo box",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 9,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 66,
+  "rating": 5,
+  "description": "Vertical Jump Training is an intermediate basketball drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 9 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 90,
+  "name": "3-on-3 Half-Court Game",
+  "sport": "Basketball",
+  "skill": "Conditioning",
+  "equipment": "Ball & hoop",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Team",
+  "durationMin": 20,
+  "met": 8.5,
+  "target": {
+   "minutes": 10
+  },
+  "popularity": 64,
+  "rating": 3.9,
+  "description": "3-on-3 Half-Court Game is an intermediate basketball drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best in a small group and takes about 20 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Finishing in the Box",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 25,
+  "met": 6,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 87,
+  "rating": 4,
+  "description": "Finishing in the Box is a beginner football drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 25 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Volley Finishing",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 44,
+  "rating": 4.9,
+  "description": "Volley Finishing is an intermediate football drill that builds shooting technique and consistency under repetition. It works best with a partner and takes about 18 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 93,
+  "name": "Long-Range Shots",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 21,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 94,
+  "rating": 4.6,
+  "description": "Long-Range Shots is an intermediate football drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 21 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 94,
+  "name": "Penalty Kicks",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 24,
+  "met": 3.5,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 49,
+  "rating": 4.2,
+  "description": "Penalty Kicks is a beginner football drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 24 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 95,
+  "name": "Free Kick Practice",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Advanced",
+  "intensity": "Low",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 3.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 57,
+  "rating": 3.8,
+  "description": "Free Kick Practice is an advanced football drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 96,
+  "name": "Weak-Foot Finishing",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 19,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 83,
+  "rating": 4.6,
+  "description": "Weak-Foot Finishing is an intermediate football drill that builds shooting technique and consistency under repetition. It works best on your own and takes about 19 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 97,
+  "name": "One-on-One vs Keeper",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 65,
+  "rating": 4.7,
+  "description": "One-on-One vs Keeper is an advanced football drill that builds shooting technique and consistency under repetition. It works best with a partner and takes about 17 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 98,
+  "name": "Header Finishing",
+  "sport": "Football",
+  "skill": "Shooting",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 21,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 69,
+  "rating": 4.7,
+  "description": "Header Finishing is an intermediate football drill that builds shooting technique and consistency under repetition. It works best with a partner and takes about 21 minutes.",
+  "instructions": [
+   "Set your feet before the ball arrives.",
+   "Use the same release point every attempt.",
+   "Follow through toward the target.",
+   "Count makes and attempts honestly."
+  ],
+  "tips": [
+   "Start close and move back only after a good streak.",
+   "Finish every session with pressure shots."
+  ]
+ },
+ {
+  "id": 99,
+  "name": "Cone Slalom Dribble",
+  "sport": "Football",
+  "skill": "Dribbling",
+  "equipment": "Cones",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 6,
+  "target": {
+   "minutes": 9
+  },
+  "popularity": 56,
+  "rating": 3.7,
+  "description": "Cone Slalom Dribble is a beginner football drill that builds close control and changes of direction at speed. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Keep the ball within one step.",
+   "Use both feet and all surfaces of the foot.",
+   "Lift your head between touches.",
+   "Accelerate out of every move."
+  ],
+  "tips": [
+   "Master the move slowly before adding speed.",
+   "Finish each rep with a pass or shot."
+  ]
+ },
+ {
+  "id": 100,
+  "name": "Inside-Outside Touches",
+  "sport": "Football",
+  "skill": "Dribbling",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 54,
+  "rating": 4,
+  "description": "Inside-Outside Touches is a beginner football drill that builds close control and changes of direction at speed. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Keep the ball within one step.",
+   "Use both feet and all surfaces of the foot.",
+   "Lift your head between touches.",
+   "Accelerate out of every move."
+  ],
+  "tips": [
+   "Master the move slowly before adding speed.",
+   "Finish each rep with a pass or shot."
+  ]
+ },
+ {
+  "id": 101,
+  "name": "Step-Over Series",
+  "sport": "Football",
+  "skill": "Dribbling",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 10,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 77,
+  "rating": 3.6,
+  "description": "Step-Over Series is an intermediate football drill that builds close control and changes of direction at speed. It works best on your own and takes about 10 minutes.",
+  "instructions": [
+   "Keep the ball within one step.",
+   "Use both feet and all surfaces of the foot.",
+   "Lift your head between touches.",
+   "Accelerate out of every move."
+  ],
+  "tips": [
+   "Master the move slowly before adding speed.",
+   "Finish each rep with a pass or shot."
+  ]
+ },
+ {
+  "id": 102,
+  "name": "Elastico Practice",
+  "sport": "Football",
+  "skill": "Dribbling",
+  "equipment": "Ball",
+  "difficulty": "Advanced",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 14,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 62,
+  "rating": 3.6,
+  "description": "Elastico Practice is an advanced football drill that builds close control and changes of direction at speed. It works best on your own and takes about 14 minutes.",
+  "instructions": [
+   "Keep the ball within one step.",
+   "Use both feet and all surfaces of the foot.",
+   "Lift your head between touches.",
+   "Accelerate out of every move."
+  ],
+  "tips": [
+   "Master the move slowly before adding speed.",
+   "Finish each rep with a pass or shot."
+  ]
+ },
+ {
+  "id": 103,
+  "name": "Speed Dribble Sprints",
+  "sport": "Football",
+  "skill": "Dribbling",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "minutes": 8
+  },
+  "popularity": 63,
+  "rating": 4,
+  "description": "Speed Dribble Sprints is an intermediate football drill that builds close control and changes of direction at speed. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Keep the ball within one step.",
+   "Use both feet and all surfaces of the foot.",
+   "Lift your head between touches.",
+   "Accelerate out of every move."
+  ],
+  "tips": [
+   "Master the move slowly before adding speed.",
+   "Finish each rep with a pass or shot."
+  ]
+ },
+ {
+  "id": 104,
+  "name": "1v1 Box Dribbling",
+  "sport": "Football",
+  "skill": "Dribbling",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 24,
+  "met": 8.5,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 42,
+  "rating": 3.6,
+  "description": "1v1 Box Dribbling is an intermediate football drill that builds close control and changes of direction at speed. It works best with a partner and takes about 24 minutes.",
+  "instructions": [
+   "Keep the ball within one step.",
+   "Use both feet and all surfaces of the foot.",
+   "Lift your head between touches.",
+   "Accelerate out of every move."
+  ],
+  "tips": [
+   "Master the move slowly before adding speed.",
+   "Finish each rep with a pass or shot."
+  ]
+ },
+ {
+  "id": 105,
+  "name": "Wall Passing",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "accuracy",
+  "players": "Solo",
+  "durationMin": 18,
+  "met": 3.5,
+  "target": {
+   "attempts": 50
+  },
+  "popularity": 81,
+  "rating": 4.8,
+  "description": "Wall Passing is a beginner football drill that builds passing accuracy, timing and decision making. It works best on your own and takes about 18 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 106,
+  "name": "Long Ball Switches",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 20,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 40,
+  "rating": 4.7,
+  "description": "Long Ball Switches is an intermediate football drill that builds passing accuracy, timing and decision making. It works best with a partner and takes about 20 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 107,
+  "name": "Rondo 4v1",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Team",
+  "durationMin": 19,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 48,
+  "rating": 3.7,
+  "description": "Rondo 4v1 is an intermediate football drill that builds passing accuracy, timing and decision making. It works best in a small group and takes about 19 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 108,
+  "name": "Through-Ball Accuracy",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Cones",
+  "difficulty": "Advanced",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 19,
+  "met": 6,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 42,
+  "rating": 3.8,
+  "description": "Through-Ball Accuracy is an advanced football drill that builds passing accuracy, timing and decision making. It works best with a partner and takes about 19 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 109,
+  "name": "Crossing from the Wing",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 22,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 52,
+  "rating": 3.5,
+  "description": "Crossing from the Wing is an intermediate football drill that builds passing accuracy, timing and decision making. It works best with a partner and takes about 22 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 110,
+  "name": "Triangle Passing",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Cones",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Team",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 85,
+  "rating": 3.6,
+  "description": "Triangle Passing is a beginner football drill that builds passing accuracy, timing and decision making. It works best in a small group and takes about 15 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ },
+ {
+  "id": 111,
+  "name": "Ball Juggling",
+  "sport": "Football",
+  "skill": "First touch",
+  "equipment": "Ball",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 72,
+  "rating": 4.2,
+  "description": "Ball Juggling is a beginner football drill that builds receiving the ball cleanly and setting up the next action. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Open your body before the ball arrives.",
+   "Cushion the ball with a relaxed surface.",
+   "Take the first touch away from pressure.",
+   "Play the next action within two touches."
+  ],
+  "tips": [
+   "Use the weaker foot in every other round.",
+   "Vary the height and speed of the ball."
+  ]
+ },
+ {
+  "id": 112,
+  "name": "Aerial Control",
+  "sport": "Football",
+  "skill": "First touch",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 98,
+  "rating": 3.9,
+  "description": "Aerial Control is an intermediate football drill that builds receiving the ball cleanly and setting up the next action. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Open your body before the ball arrives.",
+   "Cushion the ball with a relaxed surface.",
+   "Take the first touch away from pressure.",
+   "Play the next action within two touches."
+  ],
+  "tips": [
+   "Use the weaker foot in every other round.",
+   "Vary the height and speed of the ball."
+  ]
+ },
+ {
+  "id": 113,
+  "name": "Receive and Turn",
+  "sport": "Football",
+  "skill": "First touch",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 57,
+  "rating": 4.2,
+  "description": "Receive and Turn is an intermediate football drill that builds receiving the ball cleanly and setting up the next action. It works best with a partner and takes about 15 minutes.",
+  "instructions": [
+   "Open your body before the ball arrives.",
+   "Cushion the ball with a relaxed surface.",
+   "Take the first touch away from pressure.",
+   "Play the next action within two touches."
+  ],
+  "tips": [
+   "Use the weaker foot in every other round.",
+   "Vary the height and speed of the ball."
+  ]
+ },
+ {
+  "id": 114,
+  "name": "Rebounder First Touch",
+  "sport": "Football",
+  "skill": "First touch",
+  "equipment": "Rebounder",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 15,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 53,
+  "rating": 4,
+  "description": "Rebounder First Touch is a beginner football drill that builds receiving the ball cleanly and setting up the next action. It works best on your own and takes about 15 minutes.",
+  "instructions": [
+   "Open your body before the ball arrives.",
+   "Cushion the ball with a relaxed surface.",
+   "Take the first touch away from pressure.",
+   "Play the next action within two touches."
+  ],
+  "tips": [
+   "Use the weaker foot in every other round.",
+   "Vary the height and speed of the ball."
+  ]
+ },
+ {
+  "id": 115,
+  "name": "Jockeying Drill",
+  "sport": "Football",
+  "skill": "Defending",
+  "equipment": "Cones",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Partner",
+  "durationMin": 16,
+  "met": 6,
+  "target": {
+   "minutes": 8
+  },
+  "popularity": 75,
+  "rating": 3.8,
+  "description": "Jockeying Drill is a beginner football drill that builds one-on-one defending, positioning and timing. It works best with a partner and takes about 16 minutes.",
+  "instructions": [
+   "Approach quickly, then slow down for the last steps.",
+   "Stay side-on to show the attacker one way.",
+   "Be patient and wait for a heavy touch.",
+   "Commit to the tackle only when sure."
+  ],
+  "tips": [
+   "Never dive in on the halfway line.",
+   "Recover goal-side after every rep."
+  ]
+ },
+ {
+  "id": 116,
+  "name": "Tackle Timing",
+  "sport": "Football",
+  "skill": "Defending",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 61,
+  "rating": 4.2,
+  "description": "Tackle Timing is an intermediate football drill that builds one-on-one defending, positioning and timing. It works best with a partner and takes about 15 minutes.",
+  "instructions": [
+   "Approach quickly, then slow down for the last steps.",
+   "Stay side-on to show the attacker one way.",
+   "Be patient and wait for a heavy touch.",
+   "Commit to the tackle only when sure."
+  ],
+  "tips": [
+   "Never dive in on the halfway line.",
+   "Recover goal-side after every rep."
+  ]
+ },
+ {
+  "id": 117,
+  "name": "Recovery Runs",
+  "sport": "Football",
+  "skill": "Defending",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 60,
+  "rating": 4.6,
+  "description": "Recovery Runs is an intermediate football drill that builds one-on-one defending, positioning and timing. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Approach quickly, then slow down for the last steps.",
+   "Stay side-on to show the attacker one way.",
+   "Be patient and wait for a heavy touch.",
+   "Commit to the tackle only when sure."
+  ],
+  "tips": [
+   "Never dive in on the halfway line.",
+   "Recover goal-side after every rep."
+  ]
+ },
+ {
+  "id": 118,
+  "name": "Heading Clearances",
+  "sport": "Football",
+  "skill": "Defending",
+  "equipment": "Ball",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "reps",
+  "players": "Partner",
+  "durationMin": 16,
+  "met": 6,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 92,
+  "rating": 4.1,
+  "description": "Heading Clearances is an intermediate football drill that builds one-on-one defending, positioning and timing. It works best with a partner and takes about 16 minutes.",
+  "instructions": [
+   "Approach quickly, then slow down for the last steps.",
+   "Stay side-on to show the attacker one way.",
+   "Be patient and wait for a heavy touch.",
+   "Commit to the tackle only when sure."
+  ],
+  "tips": [
+   "Never dive in on the halfway line.",
+   "Recover goal-side after every rep."
+  ]
+ },
+ {
+  "id": 119,
+  "name": "Shot Stopping",
+  "sport": "Football",
+  "skill": "Goalkeeping",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 19,
+  "met": 8.5,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 59,
+  "rating": 3.6,
+  "description": "Shot Stopping is an intermediate football drill that builds shot stopping, handling and distribution. It works best with a partner and takes about 19 minutes.",
+  "instructions": [
+   "Set your stance before the shot.",
+   "Move your feet before you dive.",
+   "Attack the ball with both hands.",
+   "Secure the ball or push it wide."
+  ],
+  "tips": [
+   "Count saves and shots faced to track progress.",
+   "Warm up the hands and hips first."
+  ]
+ },
+ {
+  "id": 120,
+  "name": "Diving Saves",
+  "sport": "Football",
+  "skill": "Goalkeeping",
+  "equipment": "Ball & goal",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 19,
+  "met": 8.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 84,
+  "rating": 4.9,
+  "description": "Diving Saves is an advanced football drill that builds shot stopping, handling and distribution. It works best with a partner and takes about 19 minutes.",
+  "instructions": [
+   "Set your stance before the shot.",
+   "Move your feet before you dive.",
+   "Attack the ball with both hands.",
+   "Secure the ball or push it wide."
+  ],
+  "tips": [
+   "Count saves and shots faced to track progress.",
+   "Warm up the hands and hips first."
+  ]
+ },
+ {
+  "id": 121,
+  "name": "Goal Kick Distance",
+  "sport": "Football",
+  "skill": "Goalkeeping",
+  "equipment": "Ball & goal",
+  "difficulty": "Beginner",
+  "intensity": "Low",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 16,
+  "met": 3.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 77,
+  "rating": 4.2,
+  "description": "Goal Kick Distance is a beginner football drill that builds shot stopping, handling and distribution. It works best on your own and takes about 16 minutes.",
+  "instructions": [
+   "Set your stance before the shot.",
+   "Move your feet before you dive.",
+   "Attack the ball with both hands.",
+   "Secure the ball or push it wide."
+  ],
+  "tips": [
+   "Count saves and shots faced to track progress.",
+   "Warm up the hands and hips first."
+  ]
+ },
+ {
+  "id": 122,
+  "name": "Cross Claiming",
+  "sport": "Football",
+  "skill": "Goalkeeping",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "Medium",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 15,
+  "met": 6,
+  "target": {
+   "attempts": 25
+  },
+  "popularity": 95,
+  "rating": 4.3,
+  "description": "Cross Claiming is an intermediate football drill that builds shot stopping, handling and distribution. It works best with a partner and takes about 15 minutes.",
+  "instructions": [
+   "Set your stance before the shot.",
+   "Move your feet before you dive.",
+   "Attack the ball with both hands.",
+   "Secure the ball or push it wide."
+  ],
+  "tips": [
+   "Count saves and shots faced to track progress.",
+   "Warm up the hands and hips first."
+  ]
+ },
+ {
+  "id": 123,
+  "name": "Reaction Saves",
+  "sport": "Football",
+  "skill": "Goalkeeping",
+  "equipment": "Rebounder",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "accuracy",
+  "players": "Partner",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "attempts": 20
+  },
+  "popularity": 84,
+  "rating": 4,
+  "description": "Reaction Saves is an advanced football drill that builds shot stopping, handling and distribution. It works best with a partner and takes about 17 minutes.",
+  "instructions": [
+   "Set your stance before the shot.",
+   "Move your feet before you dive.",
+   "Attack the ball with both hands.",
+   "Secure the ball or push it wide."
+  ],
+  "tips": [
+   "Count saves and shots faced to track progress.",
+   "Warm up the hands and hips first."
+  ]
+ },
+ {
+  "id": 124,
+  "name": "Beep Test",
+  "sport": "Football",
+  "skill": "Conditioning",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 12,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 49,
+  "rating": 3.6,
+  "description": "Beep Test is an intermediate football drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 12 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 125,
+  "name": "Agility Ladder Footwork",
+  "sport": "Football",
+  "skill": "Conditioning",
+  "equipment": "Agility ladder",
+  "difficulty": "Beginner",
+  "intensity": "Medium",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 13,
+  "met": 6,
+  "target": {
+   "minutes": 7
+  },
+  "popularity": 95,
+  "rating": 4.6,
+  "description": "Agility Ladder Footwork is a beginner football drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 13 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 126,
+  "name": "Interval Sprints",
+  "sport": "Football",
+  "skill": "Conditioning",
+  "equipment": "Cones",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 17,
+  "met": 8.5,
+  "target": {
+   "minutes": 9
+  },
+  "popularity": 83,
+  "rating": 3.9,
+  "description": "Interval Sprints is an intermediate football drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 17 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 127,
+  "name": "Small-Sided Game",
+  "sport": "Football",
+  "skill": "Conditioning",
+  "equipment": "Ball & goal",
+  "difficulty": "Intermediate",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Team",
+  "durationMin": 15,
+  "met": 8.5,
+  "target": {
+   "minutes": 8
+  },
+  "popularity": 74,
+  "rating": 4.4,
+  "description": "Small-Sided Game is an intermediate football drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best in a small group and takes about 15 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 128,
+  "name": "Hill Sprints",
+  "sport": "Football",
+  "skill": "Conditioning",
+  "equipment": "Bodyweight",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "reps",
+  "players": "Solo",
+  "durationMin": 10,
+  "met": 8.5,
+  "target": {
+   "sets": 3,
+   "reps": 12
+  },
+  "popularity": 84,
+  "rating": 4.5,
+  "description": "Hill Sprints is an advanced football drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 10 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 129,
+  "name": "Shuttle Runs",
+  "sport": "Football",
+  "skill": "Conditioning",
+  "equipment": "Cones",
+  "difficulty": "Beginner",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Solo",
+  "durationMin": 12,
+  "met": 8.5,
+  "target": {
+   "minutes": 6
+  },
+  "popularity": 51,
+  "rating": 4.7,
+  "description": "Shuttle Runs is a beginner football drill that builds aerobic capacity, speed endurance and recovery between efforts. It works best on your own and takes about 12 minutes.",
+  "instructions": [
+   "Warm up for at least five minutes.",
+   "Work hard during each interval at a pace you can repeat.",
+   "Recover actively between rounds.",
+   "Cool down and stretch afterwards."
+  ],
+  "tips": [
+   "Track your work so you can beat it next time.",
+   "Hydrate before and after the session."
+  ]
+ },
+ {
+  "id": 130,
+  "name": "Possession Game 5v5",
+  "sport": "Football",
+  "skill": "Passing",
+  "equipment": "Cones",
+  "difficulty": "Advanced",
+  "intensity": "High",
+  "metric": "time",
+  "players": "Team",
+  "durationMin": 14,
+  "met": 8.5,
+  "target": {
+   "minutes": 7
+  },
+  "popularity": 90,
+  "rating": 4.9,
+  "description": "Possession Game 5v5 is an advanced football drill that builds passing accuracy, timing and decision making. It works best in a small group and takes about 14 minutes.",
+  "instructions": [
+   "Face the target and step into the pass.",
+   "Pass with the correct surface and a firm pace.",
+   "Move into a new space after each pass.",
+   "Communicate with partners on every touch."
+  ],
+  "tips": [
+   "Accuracy first, then speed.",
+   "Disguise the pass by looking away late."
+  ]
+ }
+]
