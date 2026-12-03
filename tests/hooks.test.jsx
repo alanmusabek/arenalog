@@ -3,10 +3,12 @@ import { describe, expect, it, vi } from "vitest";
 import { useDebounce } from "../src/hooks/useDebounce";
 import { useFetch } from "../src/hooks/useFetch";
 import { Provider } from "react-redux";
-import { makeStore } from "../src/app/store";
+import { configureStore } from "@reduxjs/toolkit";
+import networkReducer from "../src/features/network/networkSlice";
 
-// useFetch reads the online status from Redux, so it needs a store.
-const wrapper = ({ children }) => <Provider store={makeStore()}>{children}</Provider>;
+// useFetch reads the online status from Redux, so it needs a store — but only the network
+// slice (the full store would load Firebase, which has no keys in the CI test step).
+const wrapper = ({ children }) => <Provider store={configureStore({ reducer: { network: networkReducer } })}>{children}</Provider>;
 
 describe("useDebounce", () => {
   it("updates only after the delay", () => {
